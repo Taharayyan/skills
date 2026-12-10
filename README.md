@@ -1,7 +1,5 @@
-# OpenCode Skills Catalog
+# skills
 
-This repository documents all ~190 built-in skills available in [OpenCode](https://opencode.ai).
+All OpenCode skills from `C:\Users\hp\.config\opencode\skills`, pushed as-is — one folder per skill (each with its `SKILL.md` and supporting files).
 
-> **Note**: These are the **built-in skills** that ship with OpenCode. They are not personal/custom skills. You don't install them — they're available automatically when you use OpenCode.
-
-See README for full list.
+To use: copy a folder into your OpenCode skills directory (`~/.config/opencode/skills/`).
